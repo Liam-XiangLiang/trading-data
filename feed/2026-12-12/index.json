@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "generated_at": "2026-12-12T00:47:56.551107+00:00",
+ "generated_at": "2026-12-12T00:48:31.830420+00:00",
  "fmt": "webp",
  "cards": [
   {
@@ -869,6 +869,62 @@
     "W": "C",
     "D": "B",
     "H": "1"
+   }
+  },
+  {
+   "tv": "BINANCE:XLMUSDT.P",
+   "file": "BINANCE_XLMUSDT.P.webp",
+   "file_m": "BINANCE_XLMUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "A",
+    "D": "B",
+    "H": "1"
+   }
+  },
+  {
+   "tv": "BINANCE:1000PEPEUSDT.P",
+   "file": "BINANCE_1000PEPEUSDT.P.webp",
+   "file_m": "BINANCE_1000PEPEUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "2",
+    "D": "B",
+    "H": "B"
+   }
+  },
+  {
+   "tv": "BINANCE:AAVEUSDT.P",
+   "file": "BINANCE_AAVEUSDT.P.webp",
+   "file_m": "BINANCE_AAVEUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "A",
+    "D": "B",
+    "H": "B"
+   }
+  },
+  {
+   "tv": "BINANCE:BARDUSDT.P",
+   "file": "BINANCE_BARDUSDT.P.webp",
+   "file_m": "BINANCE_BARDUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "B",
+    "H": "2"
    }
   }
  ]
