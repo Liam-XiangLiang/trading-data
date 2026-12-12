@@ -1,6 +1,6 @@
 {
  "date": "2026-12-12",
- "generated_at": "2026-12-12T00:48:31.830420+00:00",
+ "generated_at": "2026-12-12T00:51:13.836845+00:00",
  "fmt": "webp",
  "cards": [
   {
@@ -924,6 +924,496 @@
    "waves": {
     "W": "B",
     "D": "B",
+    "H": "2"
+   }
+  },
+  {
+   "tv": "BINANCE:NEARUSDT.P",
+   "file": "BINANCE_NEARUSDT.P.webp",
+   "file_m": "BINANCE_NEARUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "2",
+    "D": "C",
+    "H": "B"
+   }
+  },
+  {
+   "tv": "BINANCE:STRKUSDT.P",
+   "file": "BINANCE_STRKUSDT.P.webp",
+   "file_m": "BINANCE_STRKUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "1",
+    "H": "B"
+   }
+  },
+  {
+   "tv": "BINANCE:ADAUSDT.P",
+   "file": "BINANCE_ADAUSDT.P.webp",
+   "file_m": "BINANCE_ADAUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "C",
+    "D": "B",
+    "H": "B"
+   }
+  },
+  {
+   "tv": "BINANCE:AKEUSDT.P",
+   "file": "BINANCE_AKEUSDT.P.webp",
+   "file_m": "BINANCE_AKEUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "A",
+    "D": "B",
+    "H": "2"
+   }
+  },
+  {
+   "tv": "BINANCE:SUIUSDT.P",
+   "file": "BINANCE_SUIUSDT.P.webp",
+   "file_m": "BINANCE_SUIUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "C",
+    "D": "B",
+    "H": "B"
+   }
+  },
+  {
+   "tv": "BINANCE:TAOUSDT.P",
+   "file": "BINANCE_TAOUSDT.P.webp",
+   "file_m": "BINANCE_TAOUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "A",
+    "D": "C",
+    "H": "B"
+   }
+  },
+  {
+   "tv": "BINANCE:PHAROSUSDT.P",
+   "file": "BINANCE_PHAROSUSDT.P.webp",
+   "file_m": "BINANCE_PHAROSUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "",
+    "D": "3",
+    "H": "2"
+   }
+  },
+  {
+   "tv": "BINANCE:EDENUSDT.P",
+   "file": "BINANCE_EDENUSDT.P.webp",
+   "file_m": "BINANCE_EDENUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "C",
+    "D": "1",
+    "H": "A"
+   }
+  },
+  {
+   "tv": "BINANCE:ALGOUSDT.P",
+   "file": "BINANCE_ALGOUSDT.P.webp",
+   "file_m": "BINANCE_ALGOUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "1",
+    "H": "3"
+   }
+  },
+  {
+   "tv": "BINANCE:BTWUSDT.P",
+   "file": "BINANCE_BTWUSDT.P.webp",
+   "file_m": "BINANCE_BTWUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "",
+    "D": "1",
+    "H": "2"
+   }
+  },
+  {
+   "tv": "BINANCE:AVAXUSDT.P",
+   "file": "BINANCE_AVAXUSDT.P.webp",
+   "file_m": "BINANCE_AVAXUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "C",
+    "D": "B",
+    "H": "1"
+   }
+  },
+  {
+   "tv": "BINANCE:EVAAUSDT.P",
+   "file": "BINANCE_EVAAUSDT.P.webp",
+   "file_m": "BINANCE_EVAAUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "1",
+    "D": "A",
+    "H": "2"
+   }
+  },
+  {
+   "tv": "BINANCE:CAPUSDT.P",
+   "file": "BINANCE_CAPUSDT.P.webp",
+   "file_m": "BINANCE_CAPUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "",
+    "D": "1",
+    "H": "3"
+   }
+  },
+  {
+   "tv": "BINANCE:VVVUSDT.P",
+   "file": "BINANCE_VVVUSDT.P.webp",
+   "file_m": "BINANCE_VVVUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "2",
+    "D": "A",
+    "H": "B"
+   }
+  },
+  {
+   "tv": "BINANCE:POWERUSDT.P",
+   "file": "BINANCE_POWERUSDT.P.webp",
+   "file_m": "BINANCE_POWERUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "1",
+    "H": "A"
+   }
+  },
+  {
+   "tv": "BINANCE:PREDICTUSDT.P",
+   "file": "BINANCE_PREDICTUSDT.P.webp",
+   "file_m": "BINANCE_PREDICTUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "",
+    "D": "C",
+    "H": "1"
+   }
+  },
+  {
+   "tv": "BINANCE:UNIUSDT.P",
+   "file": "BINANCE_UNIUSDT.P.webp",
+   "file_m": "BINANCE_UNIUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "2",
+    "D": "B",
+    "H": "B"
+   }
+  },
+  {
+   "tv": "BINANCE:IOTXUSDT.P",
+   "file": "BINANCE_IOTXUSDT.P.webp",
+   "file_m": "BINANCE_IOTXUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "1",
+    "H": "B"
+   }
+  },
+  {
+   "tv": "BINANCE:WLDUSDT.P",
+   "file": "BINANCE_WLDUSDT.P.webp",
+   "file_m": "BINANCE_WLDUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "A",
+    "D": "B",
+    "H": "B"
+   }
+  },
+  {
+   "tv": "BINANCE:RIVERUSDT.P",
+   "file": "BINANCE_RIVERUSDT.P.webp",
+   "file_m": "BINANCE_RIVERUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "B",
+    "H": "3"
+   }
+  },
+  {
+   "tv": "BINANCE:SKYAIUSDT.P",
+   "file": "BINANCE_SKYAIUSDT.P.webp",
+   "file_m": "BINANCE_SKYAIUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "1",
+    "H": "3"
+   }
+  },
+  {
+   "tv": "BINANCE:ZETAUSDT.P",
+   "file": "BINANCE_ZETAUSDT.P.webp",
+   "file_m": "BINANCE_ZETAUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "1",
+    "H": "B"
+   }
+  },
+  {
+   "tv": "BINANCE:UMAUSDT.P",
+   "file": "BINANCE_UMAUSDT.P.webp",
+   "file_m": "BINANCE_UMAUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "C",
+    "D": "B",
+    "H": "A"
+   }
+  },
+  {
+   "tv": "BINANCE:TRUMPUSDT.P",
+   "file": "BINANCE_TRUMPUSDT.P.webp",
+   "file_m": "BINANCE_TRUMPUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "C",
+    "D": "B",
+    "H": "1"
+   }
+  },
+  {
+   "tv": "BINANCE:TAGUSDT.P",
+   "file": "BINANCE_TAGUSDT.P.webp",
+   "file_m": "BINANCE_TAGUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "A",
+    "D": "1",
+    "H": "2"
+   }
+  },
+  {
+   "tv": "BINANCE:LTCUSDT.P",
+   "file": "BINANCE_LTCUSDT.P.webp",
+   "file_m": "BINANCE_LTCUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "A",
+    "D": "B",
+    "H": "3"
+   }
+  },
+  {
+   "tv": "BINANCE:BABYUSDT.P",
+   "file": "BINANCE_BABYUSDT.P.webp",
+   "file_m": "BINANCE_BABYUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "C",
+    "D": "C",
+    "H": "2"
+   }
+  },
+  {
+   "tv": "BINANCE:FILUSDT.P",
+   "file": "BINANCE_FILUSDT.P.webp",
+   "file_m": "BINANCE_FILUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "C",
+    "D": "B",
+    "H": "1"
+   }
+  },
+  {
+   "tv": "BINANCE:SHELLUSDT.P",
+   "file": "BINANCE_SHELLUSDT.P.webp",
+   "file_m": "BINANCE_SHELLUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "1",
+    "H": "A"
+   }
+  },
+  {
+   "tv": "BINANCE:ATUSDT.P",
+   "file": "BINANCE_ATUSDT.P.webp",
+   "file_m": "BINANCE_ATUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "C",
+    "D": "B",
+    "H": "2"
+   }
+  },
+  {
+   "tv": "BINANCE:FIGHTUSDT.P",
+   "file": "BINANCE_FIGHTUSDT.P.webp",
+   "file_m": "BINANCE_FIGHTUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "1",
+    "D": "1",
+    "H": "2"
+   }
+  },
+  {
+   "tv": "BINANCE:PORTALUSDT.P",
+   "file": "BINANCE_PORTALUSDT.P.webp",
+   "file_m": "BINANCE_PORTALUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "C",
+    "D": "1",
+    "H": "A"
+   }
+  },
+  {
+   "tv": "BINANCE:PUMPUSDT.P",
+   "file": "BINANCE_PUMPUSDT.P.webp",
+   "file_m": "BINANCE_PUMPUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "2",
+    "D": "B",
+    "H": "B"
+   }
+  },
+  {
+   "tv": "BINANCE:ENAUSDT.P",
+   "file": "BINANCE_ENAUSDT.P.webp",
+   "file_m": "BINANCE_ENAUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "A",
+    "D": "B",
+    "H": "B"
+   }
+  },
+  {
+   "tv": "BINANCE:WOOUSDT.P",
+   "file": "BINANCE_WOOUSDT.P.webp",
+   "file_m": "BINANCE_WOOUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "1",
     "H": "2"
    }
   }
