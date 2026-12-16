@@ -1,6 +1,6 @@
 {
  "date": "2026-12-16",
- "generated_at": "2026-12-16T00:32:39.148645+00:00",
+ "generated_at": "2026-12-16T00:33:44.326769+00:00",
  "fmt": "webp",
  "cards": [
   {
@@ -868,6 +868,76 @@
    "waves": {
     "W": "C",
     "D": "B",
+    "H": "A"
+   }
+  },
+  {
+   "tv": "BINANCE:MIRAUSDT.P",
+   "file": "BINANCE_MIRAUSDT.P.webp",
+   "file_m": "BINANCE_MIRAUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "B",
+    "H": "A"
+   }
+  },
+  {
+   "tv": "BINANCE:ENAUSDT.P",
+   "file": "BINANCE_ENAUSDT.P.webp",
+   "file_m": "BINANCE_ENAUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "A",
+    "D": "B",
+    "H": "A"
+   }
+  },
+  {
+   "tv": "BINANCE:PUMPUSDT.P",
+   "file": "BINANCE_PUMPUSDT.P.webp",
+   "file_m": "BINANCE_PUMPUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "A",
+    "D": "B",
+    "H": "B"
+   }
+  },
+  {
+   "tv": "BINANCE:WLDUSDT.P",
+   "file": "BINANCE_WLDUSDT.P.webp",
+   "file_m": "BINANCE_WLDUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "A",
+    "D": "B",
+    "H": "B"
+   }
+  },
+  {
+   "tv": "BINANCE:MANTRAUSDT.P",
+   "file": "BINANCE_MANTRAUSDT.P.webp",
+   "file_m": "BINANCE_MANTRAUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "C",
     "H": "A"
    }
   }
