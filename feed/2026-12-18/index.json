@@ -1,6 +1,6 @@
 {
  "date": "2026-12-18",
- "generated_at": "2026-12-18T00:32:42.648192+00:00",
+ "generated_at": "2026-12-18T00:33:39.124050+00:00",
  "fmt": "webp",
  "cards": [
   {
@@ -869,6 +869,20 @@
     "W": "C",
     "D": "B",
     "H": "1"
+   }
+  },
+  {
+   "tv": "BINANCE:1000PEPEUSDT.P",
+   "file": "BINANCE_1000PEPEUSDT.P.webp",
+   "file_m": "BINANCE_1000PEPEUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "A",
+    "D": "B",
+    "H": "2"
    }
   }
  ]
