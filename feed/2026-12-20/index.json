@@ -1,6 +1,6 @@
 {
  "date": "2026-12-20",
- "generated_at": "2026-12-20T00:32:32.912904+00:00",
+ "generated_at": "2026-12-20T00:33:27.003699+00:00",
  "fmt": "webp",
  "cards": [
   {
@@ -869,6 +869,34 @@
     "W": "B",
     "D": "B",
     "H": "1"
+   }
+  },
+  {
+   "tv": "BINANCE:UNIUSDT.P",
+   "file": "BINANCE_UNIUSDT.P.webp",
+   "file_m": "BINANCE_UNIUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "2",
+    "D": "B",
+    "H": "2"
+   }
+  },
+  {
+   "tv": "BINANCE:HANAUSDT.P",
+   "file": "BINANCE_HANAUSDT.P.webp",
+   "file_m": "BINANCE_HANAUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "3",
+    "H": "2"
    }
   }
  ]
