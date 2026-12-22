@@ -1,6 +1,6 @@
 {
  "date": "2026-12-22",
- "generated_at": "2026-12-22T00:33:14.042010+00:00",
+ "generated_at": "2026-12-22T00:34:05.530456+00:00",
  "fmt": "webp",
  "cards": [
   {
@@ -869,6 +869,62 @@
     "W": "C",
     "D": "B",
     "H": "1"
+   }
+  },
+  {
+   "tv": "BINANCE:TAOUSDT.P",
+   "file": "BINANCE_TAOUSDT.P.webp",
+   "file_m": "BINANCE_TAOUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "A",
+    "D": "B",
+    "H": "B"
+   }
+  },
+  {
+   "tv": "BINANCE:TACUSDT.P",
+   "file": "BINANCE_TACUSDT.P.webp",
+   "file_m": "BINANCE_TACUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "C",
+    "H": "B"
+   }
+  },
+  {
+   "tv": "BINANCE:BTWUSDT.P",
+   "file": "BINANCE_BTWUSDT.P.webp",
+   "file_m": "BINANCE_BTWUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "",
+    "D": "2",
+    "H": "B"
+   }
+  },
+  {
+   "tv": "BINANCE:RESOLVUSDT.P",
+   "file": "BINANCE_RESOLVUSDT.P.webp",
+   "file_m": "BINANCE_RESOLVUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "B",
+    "H": "B"
    }
   }
  ]
