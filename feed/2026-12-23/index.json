@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "generated_at": "2026-12-23T00:32:47.538558+00:00",
+ "generated_at": "2026-12-23T00:33:30.145309+00:00",
  "fmt": "webp",
  "cards": [
   {
@@ -867,6 +867,48 @@
    "hm": 2600,
    "waves": {
     "W": "C",
+    "D": "B",
+    "H": "2"
+   }
+  },
+  {
+   "tv": "BINANCE:ARBUSDT.P",
+   "file": "BINANCE_ARBUSDT.P.webp",
+   "file_m": "BINANCE_ARBUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "A",
+    "D": "B",
+    "H": "1"
+   }
+  },
+  {
+   "tv": "BINANCE:MIRAUSDT.P",
+   "file": "BINANCE_MIRAUSDT.P.webp",
+   "file_m": "BINANCE_MIRAUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "B",
+    "H": "2"
+   }
+  },
+  {
+   "tv": "BINANCE:EDGEUSDT.P",
+   "file": "BINANCE_EDGEUSDT.P.webp",
+   "file_m": "BINANCE_EDGEUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
     "D": "B",
     "H": "2"
    }
