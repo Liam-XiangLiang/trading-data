@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "generated_at": "2026-12-25T00:32:33.354150+00:00",
+ "generated_at": "2026-12-25T00:33:02.449457+00:00",
  "fmt": "webp",
  "cards": [
   {
@@ -869,6 +869,20 @@
     "W": "C",
     "D": "1",
     "H": "3"
+   }
+  },
+  {
+   "tv": "BINANCE:TOSHIUSDT.P",
+   "file": "BINANCE_TOSHIUSDT.P.webp",
+   "file_m": "BINANCE_TOSHIUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "B",
+    "H": "2"
    }
   }
  ]
