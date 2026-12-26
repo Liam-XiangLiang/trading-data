@@ -1,6 +1,6 @@
 {
  "date": "2026-12-26",
- "generated_at": "2026-12-26T00:32:21.656268+00:00",
+ "generated_at": "2026-12-26T00:33:08.461968+00:00",
  "fmt": "webp",
  "cards": [
   {
@@ -869,6 +869,34 @@
     "W": "B",
     "D": "1",
     "H": "3"
+   }
+  },
+  {
+   "tv": "BINANCE:ESPORTSUSDT.P",
+   "file": "BINANCE_ESPORTSUSDT.P.webp",
+   "file_m": "BINANCE_ESPORTSUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "B",
+    "H": "A"
+   }
+  },
+  {
+   "tv": "BINANCE:FIGHTUSDT.P",
+   "file": "BINANCE_FIGHTUSDT.P.webp",
+   "file_m": "BINANCE_FIGHTUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "1",
+    "D": "2",
+    "H": "B"
    }
   }
  ]
