@@ -1,6 +1,6 @@
 {
  "date": "2026-12-27",
- "generated_at": "2026-12-27T00:32:26.618486+00:00",
+ "generated_at": "2026-12-27T00:33:07.513016+00:00",
  "fmt": "webp",
  "cards": [
   {
@@ -869,6 +869,62 @@
     "W": "B",
     "D": "1",
     "H": "3"
+   }
+  },
+  {
+   "tv": "BINANCE:SAHARAUSDT.P",
+   "file": "BINANCE_SAHARAUSDT.P.webp",
+   "file_m": "BINANCE_SAHARAUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "B",
+    "H": "2"
+   }
+  },
+  {
+   "tv": "BINANCE:MEUSDT.P",
+   "file": "BINANCE_MEUSDT.P.webp",
+   "file_m": "BINANCE_MEUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "B",
+    "H": "2"
+   }
+  },
+  {
+   "tv": "BINANCE:FOGOUSDT.P",
+   "file": "BINANCE_FOGOUSDT.P.webp",
+   "file_m": "BINANCE_FOGOUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "B",
+    "H": "A"
+   }
+  },
+  {
+   "tv": "BINANCE:MOVEUSDT.P",
+   "file": "BINANCE_MOVEUSDT.P.webp",
+   "file_m": "BINANCE_MOVEUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "B",
+    "H": "2"
    }
   }
  ]
