@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "generated_at": "2027-01-01T00:32:29.297408+00:00",
+ "generated_at": "2027-01-01T00:33:11.946060+00:00",
  "fmt": "webp",
  "cards": [
   {
@@ -869,6 +869,48 @@
     "W": "B",
     "D": "1",
     "H": "B"
+   }
+  },
+  {
+   "tv": "BINANCE:SKYAIUSDT.P",
+   "file": "BINANCE_SKYAIUSDT.P.webp",
+   "file_m": "BINANCE_SKYAIUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "B",
+    "D": "A",
+    "H": "B"
+   }
+  },
+  {
+   "tv": "BINANCE:STARUSDT.P",
+   "file": "BINANCE_STARUSDT.P.webp",
+   "file_m": "BINANCE_STARUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "",
+    "D": "2",
+    "H": "2"
+   }
+  },
+  {
+   "tv": "BINANCE:ONDOUSDT.P",
+   "file": "BINANCE_ONDOUSDT.P.webp",
+   "file_m": "BINANCE_ONDOUSDT.P.webp",
+   "w": 1550,
+   "h": 2600,
+   "wm": 1550,
+   "hm": 2600,
+   "waves": {
+    "W": "A",
+    "D": "B",
+    "H": "A"
    }
   }
  ]
